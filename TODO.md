@@ -4,7 +4,8 @@
 
 - [x] Start an isolated Toolbx environment with pinned Rust and a locked Cargo project.
 - [x] Ship help, version and loopback health with liveness and vault readability as separate states.
-- [ ] Release an installable artifact after completing delivery checks and receiving release authorization.
+- [x] Add static release builds, local installers and a guarded tag workflow. Verify x86-64, ARM64 and RISC-V 64 builds in Dev Distrobox.
+- [ ] Publish an installable artifact after validating the live tag workflow and receiving release authorization.
 
 ## 0.2 — Import and practice
 
